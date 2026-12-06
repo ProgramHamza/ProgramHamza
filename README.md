@@ -12,7 +12,7 @@ predicted to feel, an affordable bionic hand, and a control panel you can use in
 
 | | Project | What it is |
 |---|---|---|
-| **[ENMA](https://github.com/ProgramHamza/enma_work_full)** | A spiking neural network that teaches a Unitree Go2 to move around people, rewarded by their predicted emotional response (valence and arousal). Trained with PPO in NVIDIA Isaac Lab during a research internship in Prof. Jun Miura's lab at Toyohashi University of Technology, Japan. Preprint: [doi:10.5281/zenodo.24243977](https://doi.org/10.5281/zenodo.24243977). Winner of AMAVET FVaT 2026, going to Regeneron ISEF 2027. |
+| **[ENMA](https://github.com/ProgramHamza/enma_work_full)** | A spiking neural network that teaches a Unitree Go2 to move around people, rewarded by their predicted emotional response (valence and arousal). Trained with PPO in NVIDIA Isaac Lab during a research internship in Prof. Jun Miura's lab at Toyohashi University of Technology, Japan. Preprint: [doi:10.5281/zenodo.24243977](https://doi.org/10.5281/zenodo.24243977). Winner of AMAVET FVaT 2026, qualified for Regeneron ISEF 2027. |
 | **[Antromorph](https://github.com/ProgramHamza/antromorph)** | A 3D-printed anthropomorphic robotic hand with rolling joints, driven by an ESP32 and controlled by keyboard, webcam and EEG motor imagery. Preprint: [doi:10.5281/zenodo.24905564](https://doi.org/10.5281/zenodo.24905564). National Robotics Centre and Nexttech prize; shown at Expo-Sciences Europe 2026. |
 | **[Hado 波動](https://github.com/ProgramHamza/hado)** | A sealed, glass-free control panel that works through insulated gloves, using the phase and amplitude of a radio signal sent from the glove. Started as RAFUI; now a startup. [Website](https://hado-eta.vercel.app) |
 
