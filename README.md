@@ -10,7 +10,7 @@ predicted to feel, an affordable bionic hand, and a control panel you can use in
 
 ## Projects
 
-| | Project | What it is |
+| Project | What it is |
 |---|---|---|
 | **[ENMA](https://github.com/ProgramHamza/enma_work_full)** | A spiking neural network that teaches a Unitree Go2 to move around people, rewarded by their predicted emotional response (valence and arousal). Trained with PPO in NVIDIA Isaac Lab during a research internship in Prof. Jun Miura's lab at Toyohashi University of Technology, Japan. Preprint: [doi:10.5281/zenodo.24243977](https://doi.org/10.5281/zenodo.24243977). Winner of AMAVET FVaT 2026, qualified for Regeneron ISEF 2027. |
 | **[Antromorph](https://github.com/ProgramHamza/antromorph)** | A 3D-printed anthropomorphic robotic hand with rolling joints, driven by an ESP32 and controlled by keyboard, webcam and EEG motor imagery. Preprint: [doi:10.5281/zenodo.24905564](https://doi.org/10.5281/zenodo.24905564). National Robotics Centre and Nexttech prize; shown at Expo-Sciences Europe 2026. |
@@ -25,3 +25,13 @@ predicted to feel, an affordable bionic hand, and a control panel you can use in
 ## Elsewhere
 
 Robotics tutorials on TikTok as **Arterinema**. Languages: Slovak, English, German, a bit of Spanish and Japanese.
+
+## Hackathons
+
+| Event | What we built | Code |
+|---|---|---|
+| **AIM Healthcare Hackathon**, Vienna, Oct 2026 (Track 1, clinical documentation, team of four) | **TORU**: a clinician types their role and task and gets one screen of the patient facts that task needs, each linked to its source passage. [Live demo](https://aimtoru.vercel.app) | [AIMhackathonTORU](https://github.com/ProgramHamza/AIMhackathonTORU), [submission video](https://github.com/ProgramHamza/videoaimhackathon) |
+| **Climathon** (honorable mention) | **Pesibu**: a Wi-Fi location tracker for children, designed like a Tamagotchi companion, that encourages green travel. [Website](https://pesibu.vercel.app) | [pesibu](https://github.com/ProgramHamza/pesibu) |
+| **Ružinov hackathon**, Bratislava, 2025 | A digital twin admin site. [Live site](https://v0-digital-twin-admin-site-n2.vercel.app) | [ruzinov-hackathon](https://github.com/ProgramHamza/ruzinov-hackathon) |
+
+Also: Noove Challenges (won twice), three Hacknime.to hackathons and the Eduhack start-up competition.
