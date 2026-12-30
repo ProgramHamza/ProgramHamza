@@ -16,6 +16,7 @@ predicted to feel, an affordable bionic hand, and a control panel you can use in
 | **[Antromorph](https://github.com/ProgramHamza/antromorph)** | A 3D-printed anthropomorphic robotic hand with rolling joints, driven by an ESP32 and controlled by keyboard, webcam and EEG motor imagery. Preprint: [doi:10.5281/zenodo.24905564](https://doi.org/10.5281/zenodo.24905564). National Robotics Centre and Nexttech prize; shown at Expo-Sciences Europe 2026. |
 | **[Hado 波動](https://github.com/ProgramHamza/hado)** | A sealed, glass-free control panel that works through insulated gloves, using the phase and amplitude of a radio signal sent from the glove. Started as RAFUI; now a startup. [Website](https://hado-eta.vercel.app) |
 | **[Obstabot](https://github.com/ProgramHamza/obstabot)** | A small obstacle-avoiding robot for teaching kids the basics of robotics: an HC-SR04 ultrasonic sensor, an ESP32-C3 running MicroPython and two servos in a 3D-printed body. Used at the Pikofyz 2026 physics camp. |
+| **[OmniCar](https://github.com/ProgramHamza/omnicar)** | Learn robotics from scratch by building a car. Lesson notes (in Slovak), wiring diagrams, 3D models and code that go from Ohm's law, PWM and CAD to a 3D-printed car with four mecanum wheels, an ESP32, ultrasonic sensors and a phone joystick. |
 
 ## Tools I use
 
